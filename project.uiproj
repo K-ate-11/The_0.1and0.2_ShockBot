@@ -1,0 +1,6 @@
+{
+  "Name": "The 0.1 and 0.2 Shock Bot",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}
